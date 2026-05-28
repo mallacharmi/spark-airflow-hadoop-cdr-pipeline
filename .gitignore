@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Environment
+.env
+venv/
+.venv/
+
+# Airflow
+airflow.db
+logs/
+
+# Spark
+metastore_db/
+spark-warehouse/
+
+# Hadoop
+tmp/
+hadoop_data/
+
+# Docker
+*.log
+docker-data/
+
+# Output files
+output/**/part-*.csv
+output/**/_SUCCESS
+output/**/.part*
+output/**/.crc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Mac/Linux temp
+*.swp
+*.swo
+
+# Generated datasets
+data/cdr_data.csv

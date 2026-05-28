@@ -1,0 +1,10 @@
+{
+  "job_name": "anomalous_call_detection",
+  "run_id": "manual_run",
+  "execution_timestamp_utc": "2026-05-28T07:58:07.490794+00:00",
+  "input_path": "/data/cdr_data.csv",
+  "output_path": "/output/anomalous_call_detection/manual_run",
+  "input_record_count": 2100000,
+  "output_record_count": 86632,
+  "status": "SUCCESS"
+}

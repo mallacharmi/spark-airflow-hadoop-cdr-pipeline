@@ -1,0 +1,10 @@
+{
+  "job_name": "revenue_reconciliation",
+  "run_id": "manual_run",
+  "execution_timestamp_utc": "2026-05-28T07:58:44.497984+00:00",
+  "input_path": "/data/cdr_data.csv",
+  "output_path": "/output/revenue_reconciliation/manual_run",
+  "input_record_count": 2100000,
+  "output_record_count": 1,
+  "status": "SUCCESS"
+}
